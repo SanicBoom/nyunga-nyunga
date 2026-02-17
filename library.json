@@ -1,0 +1,27 @@
+{
+  "name": "nyunga-nyunga",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "2_normal_mainspirit_a2_k9_vl3_rr2": "Mbira2_Normal_MainSpirit_A2_k9_vl3_rr2.wav",
+    "2_normal_mainspirit_a3_k1_vl3_rr2": "Mbira2_Normal_MainSpirit_A3_k1_vl3_rr2.wav",
+    "2_normal_mainspirit_as2_k13_vl3_rr2": "Mbira2_Normal_MainSpirit_A#2_k13_vl3_rr2.wav",
+    "2_normal_mainspirit_as3_k12_vl3_rr2": "Mbira2_Normal_MainSpirit_A#3_k12_vl3_rr2.wav",
+    "2_normal_mainspirit_as3_k8_vl3_rr2": "Mbira2_Normal_MainSpirit_A#3_k8_vl3_rr2.wav",
+    "2_normal_mainspirit_c3_k15_vl3_rr3": "Mbira2_Normal_MainSpirit_C3_k15_vl3_rr3.wav",
+    "2_normal_mainspirit_c4_k14_vl3_rr2": "Mbira2_Normal_MainSpirit_C4_k14_vl3_rr2.wav",
+    "2_normal_mainspirit_c4_k6_vl3_rr2": "Mbira2_Normal_MainSpirit_C4_k6_vl3_rr2.wav",
+    "2_normal_mainspirit_d3_k17_vl3_rr2": "Mbira2_Normal_MainSpirit_D3_k17_vl3_rr2.wav",
+    "2_normal_mainspirit_d4_k16_vl3_rr2": "Mbira2_Normal_MainSpirit_D4_k16_vl3_rr2.wav",
+    "2_normal_mainspirit_d4_k4_vl3_rr2": "Mbira2_Normal_MainSpirit_D4_k4_vl3_rr2.wav",
+    "2_normal_mainspirit_e3_k19_vl3_rr2": "Mbira2_Normal_MainSpirit_E3_k19_vl3_rr2.wav",
+    "2_normal_mainspirit_e3_k7_vl3_rr2": "Mbira2_Normal_MainSpirit_E3_k7_vl3_rr2.wav",
+    "2_normal_mainspirit_e4_k18_vl3_rr2": "Mbira2_Normal_MainSpirit_E4_k18_vl3_rr2.wav",
+    "2_normal_mainspirit_e4_k2_vl3_rr2": "Mbira2_Normal_MainSpirit_E4_k2_vl3_rr2.wav",
+    "2_normal_mainspirit_f2_k11_vl3_rr2": "Mbira2_Normal_MainSpirit_F2_k11_vl3_rr2.wav",
+    "2_normal_mainspirit_f3_k5_vl3_rr2": "Mbira2_Normal_MainSpirit_F3_k5_vl3_rr2.wav",
+    "2_normal_mainspirit_f4_k10_vl3_rr2": "Mbira2_Normal_MainSpirit_F4_k10_vl3_rr2.wav",
+    "2_normal_mainspirit_g3_k3_vl3_rr2": "Mbira2_Normal_MainSpirit_G3_k3_vl3_rr2.wav"
+  }
+}
